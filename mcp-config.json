@@ -1,0 +1,29 @@
+{
+  "mcpServers": {
+    "solo-distill-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "solo_distill.server",
+        "--config",
+        "/home/veryfd/project/solo-distill-mcp/config/projects.json"
+      ],
+      "env": {
+        "PYTHONPATH": "/home/veryfd/project/solo-distill-mcp/src"
+      }
+    },
+    "chrome-devtools-remote": {
+      "command": "/home/veryfd/.nvm/versions/node/v24.21.0/bin/npx",
+      "args": [
+        "-y",
+        "chrome-devtools-mcp@latest",
+        "--browserUrl",
+        "http://127.0.0.1:9222"
+      ],
+      "env": {
+        "PATH": "/home/veryfd/.nvm/versions/node/v24.21.0/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+        "CHROME_DEVTOOLS_MCP_NO_USAGE_STATISTICS": "true"
+      }
+    }
+  }
+}
